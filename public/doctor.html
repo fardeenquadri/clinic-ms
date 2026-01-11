@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Doctor</title>
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="page">
+      <div class="topbar">
+        <div class="brand">
+          <div class="brand-badge">+</div>
+          <div>
+            Doctor Portal<br />
+            <small>Clinic Management System</small>
+          </div>
+        </div>
+
+        <button id="logoutBtn" type="button" class="btn btn-ghost">Logout</button>
+      </div>
+
+      <div class="content">
+        <div class="section-title">
+          <h2>Doctor Dashboard</h2>
+          <span class="badge">Consultation</span>
+        </div>
+
+        <div class="grid2">
+          <div class="card">
+            <div class="section-title">
+              <h3>Waiting Visits</h3>
+              <span class="badge">Queue</span>
+            </div>
+            <p class="small">Select a visit to start consultation.</p>
+            <div id="visits"></div>
+          </div>
+
+          <div class="card">
+            <div class="section-title">
+              <h3>Prescription</h3>
+              <span class="badge">Selected</span>
+            </div>
+
+            <p id="selectedVisit" class="msg">No visit selected.</p>
+
+            <form id="prescForm">
+              <label>Diagnosis</label>
+              <input id="diagnosis" />
+
+              <label>Medicines (comma separated)</label>
+              <input id="medicines" placeholder="Paracetamol 500mg, ..." />
+
+              <label>Notes</label>
+              <textarea id="notes"></textarea>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Save prescription</button>
+              </div>
+            </form>
+
+            <p id="msg" class="msg"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/doctor.js"></script>
+</body>
+</html>
